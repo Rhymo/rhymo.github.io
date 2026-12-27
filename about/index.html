@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>取图说明 | 艺设</title><meta name="author" content="Rhymo"><meta name="copyright" content="Rhymo"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="单图获取取图方式:【微信】搜索【熊猫淘图】→进入小程序→在搜索框输入896896或输入文章编号→即可下载原图 免广获取1https:&#x2F;&#x2F;artcgdesign.flowus.cn  Bilibili：https:&#x2F;&#x2F;space.bilibili.com&#x2F;73403039 微信公众号：artcgdesign QQ群:813145834 QQ频道:pd85996286">
+<meta property="og:type" content="website">
+<meta property="og:title" content="取图说明">
+<meta property="og:url" content="https://artcg.design/about/index.html">
+<meta property="og:site_name" content="艺设">
+<meta property="og:description" content="单图获取取图方式:【微信】搜索【熊猫淘图】→进入小程序→在搜索框输入896896或输入文章编号→即可下载原图 免广获取1https:&#x2F;&#x2F;artcgdesign.flowus.cn  Bilibili：https:&#x2F;&#x2F;space.bilibili.com&#x2F;73403039 微信公众号：artcgdesign QQ群:813145834 QQ频道:pd85996286">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://artcg.design/img/avatar.jpg">
+<meta property="article:published_time" content="2025-12-31T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-27T08:55:42.926Z">
+<meta property="article:author" content="Rhymo">
+<meta property="article:tag" content="国漫,动漫,壁纸,同人,手机壁纸,二次创作,插画,粉丝创作,原创,个人创作站,图站">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://artcg.design/img/avatar.jpg"><link rel="shortcut icon" href="/img/favicon-32x32.ico"><link rel="canonical" href="https://artcg.design/about/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=1.1.4"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        const metaColor = document.querySelector('meta[name="theme-color"]')
+        if (metaColor !== null) metaColor.setAttribute('content', 'undefined')
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        const metaColor = document.querySelector('meta[name="theme-color"]')
+        if (metaColor !== null) metaColor.setAttribute('content', 'undefined')
+      }
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      // 'auto' 解析：优先跟随系统配色；系统无明确偏好（或 autoChangeMode===2 强制时间）时按时间段回退
+      const resolveAutoTheme = () => {
+        if (0 !== 2) {
+          if (window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark'
+          if (window.matchMedia('(prefers-color-scheme: light)').matches) return 'light'
+        }
+        const hour = new Date().getHours()
+        return (hour < 6 || hour >= 18) ? 'dark' : 'light'
+      }
+      btf.resolveAutoTheme = resolveAutoTheme
+
+      // 应用某个保存值并返回实际生效的 'dark' / 'light'
+      const applyThemeMode = mode => {
+        const real = (mode === 'light' || mode === 'dark') ? mode : resolveAutoTheme()
+        real === 'dark' ? activateDarkMode() : activateLightMode()
+        return real
+      }
+      btf.applyThemeMode = applyThemeMode
+
+      applyThemeMode(saveToLocal.get('theme'))
+    
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":false,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: true,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: true
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '取图说明',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'page'
+}</script><meta name="generator" content="Hexo 7.3.0"></head><body><a class="skip-to-content" href="#content-inner">跳转到主要内容</a><div id="loading-box"><div class="loading-stage"><div class="loading-ring" aria-hidden="true"><div class="ring-arc"></div></div><div class="loading-word">艺设</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      if ($loadingBox.classList.contains('loaded')) return
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
+    }
+  }
+
+  preloader.initLoading()
+
+  if (document.readyState === 'complete') {
+    preloader.endLoading()
+  } else {
+    window.addEventListener('load', preloader.endLoading)
+    setTimeout(preloader.endLoading, 7000)
+  }
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">6</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">8</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 取图说明</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div></div></div></div><div class="page type-about" id="body-wrap"><header class="not-top-img" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" no-lazyload src="/img/logo.png" alt="Logo"></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 取图说明</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><h1 class="title-seo">取图说明</h1></header><main class="layout hide-aside" id="content-inner"><div class="nc" id="page"><div class="about-page"><div class="about-profile"><div class="about-avatar"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/avatar.jpg" alt="Rhymo" onerror="this.onerror=null;this.src='/img/friend_404.gif'"></div><div class="about-tip">始于热爱，成于创造 👋</div><h1 class="about-name">Rhymo</h1><div class="about-bio">学习者 · 思考者 · 折腾爱好者</div><div class="about-skills"><span>AIGC</span><span>ComfyUI</span><span>王者荣耀</span><span>绘画</span><span>设计</span></div><div class="about-social"><a href="https://space.bilibili.com/73403039" target="_blank" rel="noopener" title="Bilibili"><i class="fab fa-bilibili"></i></a><a href="https://www.pixiv.net/users/33995853" target="_blank" rel="noopener" title="Pixiv"><i class="fa-brands fa-pixiv"></i></a></div></div><div class="about-stats"><div class="about-stat-item"><span class="about-stat-value">2020</span><span class="about-stat-name">建站于</span></div><div class="about-stat-item"><span class="about-stat-value">持续更新</span><span class="about-stat-name">状态</span></div><div class="about-stat-item"><span class="about-stat-value">中国</span><span class="about-stat-name">坐标</span></div></div><div class="container about-content" id="article-container"><h1 id="单图获取"><a href="#单图获取" class="headerlink" title="单图获取"></a>单图获取</h1><p>取图方式:【微信】搜索【熊猫淘图】→进入小程序→在搜索框输入896896或输入文章编号→即可下载原图</p>
+<h1 id="免广获取"><a href="#免广获取" class="headerlink" title="免广获取"></a>免广获取</h1><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">https://artcgdesign.flowus.cn</span><br></pre></td></tr></table></figure>
+
+<p>Bilibili：<a target="_blank" rel="noopener" href="https://space.bilibili.com/73403039">https://space.bilibili.com/73403039</a></p>
+<p>微信公众号：artcgdesign</p>
+<p>QQ群:813145834</p>
+<p>QQ频道:pd85996286</p>
+</div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2020 - 2026 By Rhymo</span></div><div class="footer_custom_text">ArtCG.DESIGN</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=1.1.4"></script><script src="/js/main.js?v=1.1.4"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><div class="js-pjax"></div><script defer="defer" src="/js/rightmenu.js?v=1.1.4"></script><script defer="defer" id="bg3d" data-mobile="false" data-zindex="-1" data-opacity="1" src="/js/bg3d.js?v=1.1.4"></script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : window.location.href = e.request.responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=1.1.4"></script></div></div></body></html>
