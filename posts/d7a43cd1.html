@@ -1,0 +1,1157 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>王者荣耀 英雄云缨 同人换装 P图 燎原之心 云缨 | 艺设</title><meta name="author" content="Rhymo"><meta name="copyright" content="Rhymo"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="83f2ce87874db27822bba3c4304fbc5d8a1650561683c2eb5bcbfc2799f0fde30127bca890d2cffed0b85a6c803aff7171379674f181cb56d23b8acea261d2385f154c4b0f2e1b5bbd636fd5c9acf978bce4757a3c2d99b1c08c91fe616995b605997">
+<meta property="og:type" content="article">
+<meta property="og:title" content="王者荣耀 英雄云缨 同人换装 P图 燎原之心 云缨">
+<meta property="og:url" content="https://artcg.design/posts/d7a43cd1.html">
+<meta property="og:site_name" content="艺设">
+<meta property="og:description" content="83f2ce87874db27822bba3c4304fbc5d8a1650561683c2eb5bcbfc2799f0fde30127bca890d2cffed0b85a6c803aff7171379674f181cb56d23b8acea261d2385f154c4b0f2e1b5bbd636fd5c9acf978bce4757a3c2d99b1c08c91fe616995b605997">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://pic2.imgdb.cn/i/035M1mQrmZZ8mcMPO2tg6Z.jpg">
+<meta property="article:published_time" content="2026-12-26T15:34:35.000Z">
+<meta property="article:modified_time" content="2026-12-27T15:42:34.072Z">
+<meta property="article:author" content="Rhymo">
+<meta property="article:tag" content="王者荣耀">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://pic2.imgdb.cn/i/035M1mQrmZZ8mcMPO2tg6Z.jpg"><link rel="shortcut icon" href="/img/favicon-32x32.ico"><link rel="canonical" href="https://artcg.design/posts/d7a43cd1.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=1.1.4"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        const metaColor = document.querySelector('meta[name="theme-color"]')
+        if (metaColor !== null) metaColor.setAttribute('content', 'undefined')
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        const metaColor = document.querySelector('meta[name="theme-color"]')
+        if (metaColor !== null) metaColor.setAttribute('content', 'undefined')
+      }
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      // 'auto' 解析：优先跟随系统配色；系统无明确偏好（或 autoChangeMode===2 强制时间）时按时间段回退
+      const resolveAutoTheme = () => {
+        if (0 !== 2) {
+          if (window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark'
+          if (window.matchMedia('(prefers-color-scheme: light)').matches) return 'light'
+        }
+        const hour = new Date().getHours()
+        return (hour < 6 || hour >= 18) ? 'dark' : 'light'
+      }
+      btf.resolveAutoTheme = resolveAutoTheme
+
+      // 应用某个保存值并返回实际生效的 'dark' / 'light'
+      const applyThemeMode = mode => {
+        const real = (mode === 'light' || mode === 'dark') ? mode : resolveAutoTheme()
+        real === 'dark' ? activateDarkMode() : activateLightMode()
+        return real
+      }
+      btf.applyThemeMode = applyThemeMode
+
+      applyThemeMode(saveToLocal.get('theme'))
+    
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":false,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: true,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: true
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '王者荣耀 英雄云缨 同人换装 P图 燎原之心 云缨',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><meta name="generator" content="Hexo 7.3.0"></head><body><a class="skip-to-content" href="#content-inner">跳转到主要内容</a><div id="loading-box"><div class="loading-stage"><div class="loading-ring" aria-hidden="true"><div class="ring-arc"></div></div><div class="loading-word">艺设</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      if ($loadingBox.classList.contains('loaded')) return
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
+    }
+  }
+
+  preloader.initLoading()
+
+  if (document.readyState === 'complete') {
+    preloader.endLoading()
+  } else {
+    window.addEventListener('load', preloader.endLoading)
+    setTimeout(preloader.endLoading, 7000)
+  }
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">13</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">11</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 取图说明</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" no-lazyload src="/img/logo.png" alt="Logo"></a><a class="nav-page-title" href="/"><span class="site-name">王者荣耀 英雄云缨 同人换装 P图 燎原之心 云缨</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 取图说明</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav></header><main class="layout" id="content-inner"><div class="nc" id="post"><header class="post-top"><div class="post-cover"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://pic2.imgdb.cn/i/035M1mQrmZZ8mcMPO2tg6Z.jpg" alt="王者荣耀 英雄云缨 同人换装 P图 燎原之心 云缨" loading="eager" fetchpriority="high" decoding="async" onerror="this.parentNode.style.display='none'"></div><div id="post-info"><h1 class="post-title">王者荣耀 英雄云缨 同人换装 P图 燎原之心 云缨</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-26T15:34:35.000Z" title="发表于 2026-12-26 23:34:35">2026-12-26</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-27T15:42:34.072Z" title="更新于 2026-12-27 23:42:34">2026-12-27</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/RHYMO%E5%88%9B%E4%BD%9C/">RHYMO创作</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><div class="post-body"><article class="container post-content" id="article-container"><div class="hbe hbe-container" id="hexo-blog-encrypt-ex-49q9zu-0" data-hbe-ex-container="true" data-hbe-format="4" data-salt="eee8767d970cf5cdb841d723abe45ca9e9dc289f32a40c6d13b19426c0dd78da" data-nonce="8cf940321e0e1ec64553238d" data-kdf-iterations="250000" data-auto-save="false" data-hbe-ex-mode="segment" data-wpm="密码错误" data-whm="校验失败，可尝试解密">
+  <script id="hexo-blog-encrypt-ex-49q9zu-0-data" type="hbeData" data-hmacdigest="">83f2ce87874db27822bba3c4304fbc5d8a1650561683c2eb5bcbfc2799f0fde30127bca890d2cffed0b85a6c803aff7171379674f181cb56d23b8acea261d2385f154c4b0f2e1b5bbd636fd5c9acf978bce4757a3c2d99b1c08c91fe616995b605997e92a092424b36b2488a2e0f33270c69afa6926ef82d513159b255b06060178e2cbad69696f074b8220baa8e7c83a082ec80633d2e927efcac17f1168cd1698354f39ee85d6b84e75c6a263445f9d34b56e180af0e2abbf671a2d122a9afb10b87f2963e5376a64473ca0c69de0e569b4ee1d757daa3cd5065b82ecdc8e5946ca13cfa2ecf3269a0f63124d11a55d2407d26ce688783cd</script>
+  <div class="hbe hbe-content">
+    <form id="hbeForm" class="hbe hbe-form" onsubmit="return false">
+    <div class="hbe hbe-input hbe-input-default">
+      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hexo-blog-encrypt-ex-49q9zu-0-pass">
+      <label class="hbe hbe-input-label hbe-input-label-default" for="hexo-blog-encrypt-ex-49q9zu-0-pass">
+        <span class="hbe hbe-input-label-content hbe-input-label-content-default">🔒 【微信】搜索【artcgdesign】回复【验证码】获取密码，在此输入</span>
+      </label>
+    </div>
+      <button class="hbe hbe-button" type="submit">Decrypt</button>
+      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+
+
+
+<h3>关于云缨</h3>
+为了成为和李娘子一样了不起的英雄，她孜孜不倦的钻研掠火枪，成为街坊邻里眼中“不务正业”的名门千金。初出茅庐的她意料之中地捅了许多篓子，最终被父亲大人扔进大理寺交给狄大人管束，这反而让她来到了更广阔的天地。
+
+<p>她脱下小姐的襦裙，换上练功服，系紧人字甲，火红的身影旋风般穿过长安城的大街小巷。从今天开始，“哪里有麻烦，哪里就有她”。绝不要怀疑她的热心肠，当然也不要小瞧她的破坏力。</p>
+<p>石狮子会记得哪些事</p>
+<p>大理寺门前有一对石狮子，好像从前朝的前朝就立在那儿了。说是前朝的前朝，似乎也没过多少年，起码看上去还是完完整整威风凛凛的样子——鬃毛卷曲，双目突出，公狮子张着大嘴，口中一个镂空石球，母狮脚踩一只仰着脑袋的小狮子，前爪被往来的行人摸得溜光锃亮。</p>
+<p>小云缨第一次进大理寺的时候，摸了摸石狮子的前脚，握手似的说了声：“你好呀，以后要天天见面啦。”</p>
+<p>其实早就见过啦。六岁出头的黄发小儿从大理寺门前飞奔而过，瘦的像个小皮猴子，后面跟着身背双板斧胡子拉碴的壮硕大汉，边跑边说：“下次再忍不住叫好让人家听到，就没有李娘子传奇看了！”几百米开外的地方，茶馆老板正骂骂咧咧要把围墙再加高个几丈。</p>
+<p>长高了些的小云缨吭哧吭哧拖着不知从哪儿找来的一段铁刀木，隔了几天意气风发地扛回一把比自己还高的木枪，枪头挂着串形状粗笨却颜色明亮的红缨穗子，大清早掠过长街去京畿卫，回来的时候嘴里念叨着“一扎眉团二向心，三扎脐肚四撩阴……”，路过大理寺的时候差点儿一头撞上来。</p>
+<p>石狮子眼瞅着前去练枪的小姑娘一天天变戏法似的标致了起来，却仍不着四六地每天和狐朋狗友混在一起。最近他们谋划着给枪头弄出点儿火，又是绑棉花又是捆黑炭，还叫一位周姓的访问学者帮忙搞了点附魔，可都维持不了多久。最后选择了一块黑亮的火硝石，云缨顺着街边一路舞过去，枪头摩擦石狮子底座的时候生出了火星。“我有李娘子的火晶枪了，我要成为云将军了！”小云缨嘹亮的一嗓子惊起了大理寺那群成日懒散的鸽子。</p>
+<p>“云将军，我看你是话本读魔怔了。”某天夜晚，京畿卫的大火刚灭，头发都被烧卷的小云缨被他爹拎着从大理寺门前走过，手里拖着只剩半截枪头的长枪，耷拉着脸却一副不服气的样子。爹爹生气地夺过枪一掰两断，大声教训她：“你根本就不明白拿起枪代表什么！”小姑娘从石狮子脚下捡起两节断枪，毫不示弱地吼回去：“那你教教我啊！”</p>
+<p>隔天，小云缨就被扔进了大理寺。</p>
+<p>再后来，石狮子每天都能看到体内仿佛装了永动机的小姑娘，高喊着“云将军为你解决一切麻烦！”从大理寺门口飞奔而出，活跃在长安城每个角落。疾跑捉贼烧马车，闪现抓猫撞南墙，所经之处鸡飞狗跳星火燎原。身后百米跟着提着水桶真正为您解决一切麻烦的李元芳：短短一个月，这小姑奶奶让他赔出去的银子可比他的工资高多了。</p>
+<p>岁月像流水般从石狮子眼前淌过。某天傍晚残阳如火，忽得有鼓声动地而来。很多年没听过这声音了，长安城又发生了什么不得了的大事？石狮子听到大理寺传来争吵声，然后小云缨提着枪冲出了大门。她的背影渐渐和另一个身影重叠，勾起了石狮子的回忆。忘了多少年前，那个后来被称作李娘子的平阳公主带队出征的时候，也是在漫天晚霞中，如这般挽了个花枪，英姿勃发快马扬鞭而去。</p>
+<p>某天清晨第一缕日光刺破云层，平阳公主大胜归来却似乎并不开心，她骑在马上缓慢走过长街，回身怔怔地望着天空出神，那为她发梢洗去血色的朝阳与那日为灰头土脸的小云缨濯洗伤口的朝阳是不是同样的朝阳？</p>
+<p>说不准，但反正石狮子是同一只石狮子。</p>
+<p>石狮子从前朝的前朝就立在那儿，见过的可多着呢。</p>
+<p>比如今日，伤好了七八成的小云缨终于可以重返大理寺，刚走到门口，石狮子就瞧见了她脖子上刻着“昭”字的长命锁。</p>
+<p>那长命锁是摆在李娘子的牌位前一起送回长安的，它可记得清楚。</p>
+<p>“诶诶，小芳芳，石狮子眨眼睛了！”</p>
+<p>“你上次伤到脑子了吗？别是傻了吧？”</p>
+<p>“真的，他刚刚眨了下眼睛，我对天发誓！”</p>
+<p>伫立百年的石狮子，会记得些什么事呢？小云缨一脸快乐，朝石狮子眨眨眼睛。</p>
+<p>一杆枪总能解决一些事</p>
+<p>“只消一句话，便激得云将军火染双鬓，换戎装，跨金镫，威风凛凛持枪而去。冷夜西风是霜侵发白，这一旁空荡荡幽冷长街千丈远，那一边光溜溜百尺墙头攀登难，为什么云将军她夜探长安？……”</p>
+<p>“梨膏糖，没有了。”排排坐听说书的小孩回头，朝身后的大姐姐伸手，云缨一条腿跨上长凳，怀中抱枪，嗑着瓜子，从兜里抓出一把糖放到小孩手上，扭过他的脑袋喊他认真听。</p>
+<p>“只见那黑猫机敏非常，仗着夜色翻身上墙，云将军却有奇谋妙算，她自不动如山，眼明心转，一个闪现……”</p>
+<p>“一个闪现，狠狠地撞上了李奶奶家的墙，还顺势点着了摞在墙边的马草，墙那边正在交配的两只鸡吓得叫了整整一晚上，从那天起啊，李奶奶家的鸡整整一个月都没下得了一个蛋！”不知哪儿冒出来的家伙，道骨仙风的脸上写着“砸场子”三个字，正揣着袖子走过来。</p>
+<p>云缨站起来拍拍手，遣散了听戏的小儿，钱袋子丢给说书先生，提着枪问：“你不在家养病修仙，来这儿找什么打？”</p>
+<p>“我只是听说出了本新折子叫《长安英雄云娘子》。原来，在西市捉个贼，帮老人抓抓猫，就可以做英雄啦？”</p>
+<p>“……”云缨翻了个大白眼，扛起枪扭头准备回家。</p>
+<p>“呵，你若是不服，今夜亥时来此地等我。”那人说完，便飘然而去。</p>
+<p>亥时，云缨按时赴约，紧跟那飘摇的身影，不知不觉已站在一个陌生的位置。</p>
+<p>流光百转，鱼龙混杂，三教九流，莺燕声声。她不是没来过长乐坊，却是第一次挤在人群之中观看这场盛宴，云缨感觉自己像进了一个五光十色的玻璃瓶子，炫目的光阑和鼎沸的人声令她头晕目眩，不由自主地将怀中的枪抱的更紧。</p>
+<p>那天晚上，从教坊到赌场，云缨枪挑了三个对姑娘手脚不干净的客人，帮两个乞丐打跑了围殴他们的恶徒，又闯进赌场救下一个欠了赌债的七旬老人，一杆长枪处处生花好不威风。她朝对面邀功似的扬扬头，那青年又带着她重新走了一遍，她看见接不到客的姑娘正被狠狠训斥，两个乞丐鬼鬼祟祟又偷了两壶酒，而那个欠了赌债的老人不在了，取而代之的是他刚及笄的小孙女。</p>
+<p>“这世上，多的是一杆枪解决不了的问题。”青年清透瞳仁里映出女孩儿沉默的脸。</p>
+<p>那是活在上层世界的王公贵族理解不了的无奈，是善恶对错千丝万絮纠缠在一起的囊肿，还有尚未给她看的，活跃在黑暗中的前朝血脉留下的点点梗阻。</p>
+<p>银瓶乍破，云缨第一次感觉到手里握着的，是冰冷而具有伤害性的东西。</p>
+<p>一声陡然的呼救将云缨拉回现实，一位年轻的母亲指着远处长兴坊的方向，哭叫着我的孩子。云缨脑子还没反应过来，便已拨开人流奔向长兴坊。</p>
+<p>她火染双鬓，威风凛凛持枪而去。冷夜西风是霜侵发白，跨过了人济济喧沸长街千丈远，追入了鸦阵阵翳云闭月冷墙院……</p>
+<p>青年赶上来，跳上墙头隐在暗处正数着对方有多少人，墙下的小祖宗已经一脚踹开大门，右手花枪一挽，左手朝前勾勾食指：“姑奶奶要下班了，搞快点，一起上！”</p>
+<p>对方见来者一介女流，正欲调笑，云缨三两招之间横枪掠火，直直刺入人群，瞬间已经撂翻两人。枪头与银刀碰撞出点点星火，对方愈加惊惧，云缨的双眼在电光火石间越发明亮。</p>
+<p>“都别动！”最初掳走孩子的人正用刀抵着孩子，抖着手威胁他们放下武器。</p>
+<p>“我跟她换。”云缨将枪插在旁边的泥地里，额角冒出一丝汗，她的脑子也想不出更高明的招了，“我是云府的大小姐，比这小屁孩儿贵重多了。”</p>
+<p>云缨高举空空双手，一边慢慢朝对方挪去，一边暗骂那修仙的病秧子不知躲哪儿去了。歹徒却比她还要紧张，临到跟前，他将小孩奋力往前一推就欲抓云缨的喉咙。正当此时，云缨灵敏地捕捉到背后阴影处传来轻微的破空一声，旋即以迅雷之势仰面倒下，一股气劲从她脸上掠过去，正砸在歹徒的面中。她再顺势翻身，脚下横扫，将歹徒掼地怦然砸地，眼冒金星。</p>
+<p>她回头看，那修仙的耸耸肩，将一双刚推出的云手揣回了袖子里，漫不经心的说：“我是病人，又不是废人。”</p>
+<p>“你说的对，这世上多的是一杆枪解决不了的问题。”云缨拔出自己的枪，狡黠地学那青年的语气，“可问题嘛，总是多的数不清的，解决一个是一个。”</p>
+<p>忽然腿上一重，云缨低下头去，迎上小孩闪着光的大眼睛。小孩抱着云缨的腿，仰着毛茸茸的小脑袋奶生生地开口：“姐姐的枪使得好厉害，这样又那样的，像，像个女将军！”云缨虽成日里自封云将军，但头一次被别人这么说，突然脸上一红。</p>
+<p>我可能确实还不是一个大英雄，我解决不了这世上的所有问题，但是我想我的枪现在可以保护这些小东西，有朝一日我总会成为一个可以保护更多人的大英雄。</p>
+<p>“喂，赵怀真，明天鸿胪寺有人请火锅，我带你啊。”</p>
+<p>伴着一身的伤和满脸的灰，云缨高高的马尾和枪头的点点火光被刺破阴云的一道朝阳染得灼热发烫，青年兀地一笑：</p>
+<p>“下次写一出《云将军勇闯长乐坊》吧，我给你润色润色。”</p>
+<style data-hbe-ex-inline>.hbe,
+.hbe:after,
+.hbe:before {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+.hbe-container{
+	margin: 0 auto;
+	overflow: hidden;
+}
+.hbe-content {
+	text-align: center;
+	font-size: 150%;
+	padding: 1em 0;
+}
+.hbe-form {
+	margin: 0;
+}
+.hbe[hidden],
+.hbe-form[hidden],
+.hbe-file-form[hidden],
+.hbe-file-actions[hidden] {
+	display: none !important;
+}
+.hbe-button-hidden {
+	display: none !important;
+}
+.hbe-error {
+	min-height: 1.5em;
+	color: #c0392b;
+	font-size: 0.7em;
+}
+
+.hbe-file-renderer {
+	margin: 1em 0;
+	padding: 1em;
+	border: 1px solid #34383d;
+	border-radius: 4px;
+	background: #222427;
+	color: #c9cacc;
+}
+
+.hbe-file-message {
+	margin-bottom: 0.75em;
+	font-weight: 600;
+}
+
+.hbe-file-form,
+.hbe-file-actions {
+	display: flex;
+	gap: 0.5em;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.hbe-file-actions {
+	margin-top: 0.6em;
+	justify-content: center;
+}
+
+.hbe-file-password {
+	min-width: 12em;
+	padding: 0.45em 0.6em;
+	border: 1px solid #484d54;
+	border-radius: 3px;
+	background: #1a1c1e;
+	color: #c9cacc;
+}
+
+.hbe-file-decrypt,
+.hbe-file-download {
+	padding: 0.45em 0.8em;
+	border: 1px solid #4d555e;
+	border-radius: 3px;
+	background: #30343a;
+	color: #c9cacc;
+	font: inherit;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.hbe-file-download {
+	background: #25282c;
+	color: #c9cacc;
+	transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.hbe-file-decrypt:hover {
+	border-color: #6b737d;
+	background: #3b4046;
+	color: #ffffff;
+}
+
+.hbe-file-download:hover {
+	background: #2b2e33 !important;
+	border-color: #c9cacc !important;
+	color: #c9cacc !important;
+}
+
+.hbe-file-error {
+	min-height: 1.25em;
+	margin-top: 0.5em;
+	color: #ef8b86;
+	font-size: 0.875em;
+}
+
+.hbe-file-image,
+.hbe-file-video,
+.hbe-file-audio {
+	display: block;
+	max-width: 100%;
+	margin: 0.75em auto 0;
+}
+
+.hbe-input {
+	position: relative;
+	z-index: 1;
+	display: inline-block;
+	margin: 1em;
+	width: 80%;
+	min-width: 200px;
+	vertical-align: top;
+}
+
+.hbe-input-field {
+	line-height: normal;
+	font-size: 100%;
+	margin: 0;
+	position: relative;
+	display: block;
+	float: right;
+	padding: 0.8em;
+	width: 60%;
+	border: none;
+	border-radius: 0;
+	background: #f0f0f0;
+	color: #aaa;
+	font-weight: 400;
+	font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+	-webkit-appearance: none; /* for box shadows to show on iOS */
+}
+
+.hbe-input-field:focus {
+	outline: none;
+}
+
+.hbe-input-label {
+	display: inline-block;
+	float: right;
+	padding: 0 1em;
+	width: 40%;
+	color: #696969;
+	font-weight: bold;
+	font-size: 70.25%;
+	-webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+
+.hbe-input-label-content {
+	position: relative;
+	display: block;
+	padding: 1.6em 0;
+	width: 100%;
+}
+
+.hbe-graphic {
+	position: absolute;
+	top: 0;
+	left: 0;
+	fill: none;
+}
+
+/* hbe button in post page */
+.hbe-button {
+  width: 130px;
+  height: 40px;
+  background: linear-gradient(to bottom, #4eb5e5 0%,#389ed5 100%); /* W3C */
+  border: none;
+  border-radius: 5px;
+  position: relative;
+  border-bottom: 4px solid #2b8bc6;
+  color: #fbfbfb;
+  font-weight: 600;
+  font-family: 'Open Sans', sans-serif;
+  text-shadow: 1px 1px 1px rgba(0,0,0,.4);
+  font-size: 15px;
+  text-align: left;
+  text-indent: 5px;
+  box-shadow: 0px 3px 0px 0px rgba(0,0,0,.2);
+  cursor: pointer;
+
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.hbe-button:active {
+  box-shadow: 0px 2px 0px 0px rgba(0,0,0,.2);
+  top: 1px;
+}
+
+.hbe-button:after {
+  content: "";
+  width: 0;
+  height: 0;
+  display: block;
+  border-top: 20px solid #187dbc;
+  border-bottom: 20px solid #187dbc;
+  border-left: 16px solid transparent;
+  border-right: 20px solid #187dbc;
+  position: absolute;
+  opacity: 0.6;
+  right: 0;
+  top: 0;
+  border-radius: 0 5px 5px 0;
+}
+/* hbe button in post page */
+
+/* default theme {{{ */
+.hbe-input-default {
+	overflow: hidden;
+}
+
+.hbe-input-field-default {
+	width: 100%;
+	background: transparent;
+	padding: 0.5em;
+	margin-bottom: 2em;
+	color: #f9f7f6;
+	z-index: 100;
+	opacity: 0;
+}
+
+.hbe-input-label-default {
+	width: 100%;
+	position: absolute;
+	text-align: left;
+	padding: 0.5em 0;
+	pointer-events: none;
+	font-size: 1em;
+}
+
+.hbe-input-label-default::before,
+.hbe-input-label-default::after {
+	content: '';
+	position: absolute;
+	width: 100%;
+	left: 0;
+}
+
+.hbe-input-label-default::before {
+	height: 100%;
+	background: #666666;
+	top: 0;
+	-webkit-transform: translate3d(0, -100%, 0);
+	transform: translate3d(0, -100%, 0);
+	-webkit-transition: -webkit-transform 0.2s;
+	transition: transform 0.2s;
+}
+
+.hbe-input-label-default::after {
+	height: 2px;
+	background: #666666;
+	top: 100%;
+	-webkit-transition: opacity 0.2s;
+	transition: opacity 0.2s;
+}
+
+.hbe-input-label-content-default {
+	padding: 0;
+	-webkit-transform-origin: 0 0;
+	transform-origin: 0 0;
+	-webkit-transition: -webkit-transform 0.2s, color 0.2s;
+	transition: transform 0.2s, color 0.2s;
+}
+
+.hbe-input-field-default:focus,
+.hbe-input--filled .hbe-input-field-default {
+	opacity: 1;
+	-webkit-transition: opacity 0s 0.2s;
+	transition: opacity 0s 0.2s;
+}
+
+.hbe-input-label-default::before,
+.hbe-input-label-default::after,
+.hbe-input-label-content-default,
+.hbe-input-field-default:focus,
+.hbe-input--filled .hbe-input-field-default {
+	-webkit-transition-timing-function: cubic-bezier(0, 0.25, 0.5, 1);
+	transition-timing-function: cubic-bezier(0, 0.25, 0.5, 1);
+}
+
+.hbe-input-field-default:focus + .hbe-input-label-default::before,
+.hbe-input--filled .hbe-input-label-default::before {
+	-webkit-transform: translate3d(0, 0, 0);
+	transform: translate3d(0, 0, 0);
+}
+
+.hbe-input-field-default:focus + .hbe-input-label-default::after,
+.hbe-input--filled .hbe-input-label-default::after {
+	opacity: 0;
+}
+
+.hbe-input-field-default:focus + .hbe-input-label-default .hbe-input-label-content-default,
+.hbe-input--filled .hbe-input-label-default .hbe-input-label-content-default {
+	color: #555555;
+	-webkit-transform: translate3d(0, 2.1em, 0) scale3d(0.65, 0.65, 1);
+	transform: translate3d(0, 2.1em, 0) scale3d(0.65, 0.65, 1);
+}
+/* default theme }}} */
+
+/* up theme {{{ */
+.hbe-input-up {
+	overflow: hidden;
+	padding-top: 2em;
+}
+
+.hbe-input-field-up {
+	width: 100%;
+	background: transparent;
+	opacity: 0;
+	padding: 0.35em;
+	z-index: 100;
+	color: #837482;
+}
+
+.hbe-input-label-up {
+	width: 100%;
+	bottom: 0;
+	position: absolute;
+	pointer-events: none;
+	text-align: left;
+	color: #8E9191;
+	padding: 0 0.5em;
+}
+
+.hbe-input-label-up::before {
+	content: '';
+	position: absolute;
+	width: 100%;
+	height: 4em;
+	top: 100%;
+	left: 0;
+	background: #fff;
+	border-top: 4px solid #9B9F9F;
+	-webkit-transform: translate3d(0, -3px, 0);
+	transform: translate3d(0, -3px, 0);
+	-webkit-transition: -webkit-transform 0.4s;
+	transition: transform 0.4s;
+	-webkit-transition-timing-function: cubic-bezier(0.7, 0, 0.3, 1);
+	transition-timing-function: cubic-bezier(0.7, 0, 0.3, 1);
+}
+
+.hbe-input-label-content-up {
+	padding: 0.5em 0;
+	-webkit-transform-origin: 0% 100%;
+	transform-origin: 0% 100%;
+	-webkit-transition: -webkit-transform 0.4s, color 0.4s;
+	transition: transform 0.4s, color 0.4s;
+	-webkit-transition-timing-function: cubic-bezier(0.7, 0, 0.3, 1);
+	transition-timing-function: cubic-bezier(0.7, 0, 0.3, 1);
+}
+
+.hbe-input-field-up:focus,
+.input--filled .hbe-input-field-up {
+	cursor: text;
+	opacity: 1;
+	-webkit-transition: opacity 0s 0.4s;
+	transition: opacity 0s 0.4s;
+}
+
+.hbe-input-field-up:focus + .hbe-input-label-up::before,
+.input--filled .hbe-input-label-up::before {
+	-webkit-transition-delay: 0.05s;
+	transition-delay: 0.05s;
+	-webkit-transform: translate3d(0, -3.3em, 0);
+	transform: translate3d(0, -3.3em, 0);
+}
+
+.hbe-input-field-up:focus + .hbe-input-label-up .hbe-input-label-content-up,
+.input--filled .hbe-input-label-content-up {
+	color: #6B6E6E;
+	-webkit-transform: translate3d(0, -3.3em, 0) scale3d(0.81, 0.81, 1);
+	transform: translate3d(0, -3.3em, 0) scale3d(0.81, 0.81, 1);
+}
+/* up theme }}} */
+
+/* wave theme {{{ */
+.hbe-input-wave {
+	overflow: hidden;
+	padding-top: 1em;
+}
+
+.hbe-input-field-wave {
+	padding: 0.5em 0em 0.25em;
+	width: 100%;
+	background: transparent;
+	color: #9da8b2;
+	font-size: 1.25em;
+}
+
+.hbe-input-label-wave {
+	position: absolute;
+	top: 0.95em;
+	font-size: 0.85em;
+	left: 0;
+	display: block;
+	width: 100%;
+	text-align: left;
+	padding: 0em;
+	pointer-events: none;
+	-webkit-transform-origin: 0 0;
+	transform-origin: 0 0;
+	-webkit-transition: -webkit-transform 0.2s 0.15s, color 1s;
+	transition: transform 0.2s 0.15s, color 1s;
+	-webkit-transition-timing-function: ease-out;
+	transition-timing-function: ease-out;
+}
+
+.hbe-graphic-wave {
+	stroke: #92989e;
+	pointer-events: none;
+	-webkit-transition: -webkit-transform 0.7s, stroke 0.7s;
+	transition: transform 0.7s, stroke 0.7s;
+	-webkit-transition-timing-function: cubic-bezier(0, 0.25, 0.5, 1);
+	transition-timing-function: cubic-bezier(0, 0.25, 0.5, 1);
+}
+
+.hbe-input-field-wave:focus + .hbe-input-label-wave,
+.input--filled .hbe-input-label-wave {
+	color: #333;
+	-webkit-transform: translate3d(0, -1.25em, 0) scale3d(0.75, 0.75, 1);
+	transform: translate3d(0, -1.25em, 0) scale3d(0.75, 0.75, 1);
+}
+
+.hbe-input-field-wave:focus ~ .hbe-graphic-wave,
+.input--filled .graphic-wave {
+	stroke: #333;
+	-webkit-transform: translate3d(-66.6%, 0, 0);
+	transform: translate3d(-66.6%, 0, 0);
+}
+/* wave theme }}} */
+
+/* flip theme {{{ */
+.hbe-input-field-flip {
+	width: 100%;
+	background-color: #d0d1d0;
+	border: 2px solid transparent;
+	-webkit-transition: background-color 0.25s, border-color 0.25s;
+	transition: background-color 0.25s, border-color 0.25s;
+}
+
+.hbe-input-label-flip {
+	width: 100%;
+	text-align: left;
+	position: absolute;
+	bottom: 100%;
+	pointer-events: none;
+	overflow: hidden;
+	padding: 0 1.25em;
+	-webkit-transform: translate3d(0, 3em, 0);
+	transform: translate3d(0, 3em, 0);
+	-webkit-transition: -webkit-transform 0.25s;
+	transition: transform 0.25s ;
+	-webkit-transition-timing-function: ease-in-out;
+	transition-timing-function: ease-in-out;
+}
+
+.hbe-input-label-content-flip {
+	color: #8B8C8B;
+	padding: 0.25em 0;
+	-webkit-transition: -webkit-transform 0.25s;
+	transition: transform 0.25s;
+	-webkit-transition-timing-function: ease-in-out;
+	transition-timing-function: ease-in-out;
+}
+
+.hbe-input-label-content-flip::after {
+	content: attr(data-content);
+	position: absolute;
+	font-weight: 800;
+	bottom: 100%;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	color: #666666;
+	padding: 0.25em 0;
+	letter-spacing: 1px;
+	font-size: 1em;
+}
+
+.hbe-input-field-flip:focus + .hbe-input-label-flip,
+.input--filled .hbe-input-label-flip {
+	-webkit-transform: translate3d(0, 0, 0);
+	transform: translate3d(0, 0, 0);
+}
+
+.hbe-input-field-flip:focus + .hbe-input-label-flip .hbe-input-label-content-flip,
+.input--filled .hbe-input-label-content-flip {
+	-webkit-transform: translate3d(0, 100%, 0);
+	transform: translate3d(0, 100%, 0);
+}
+
+.hbe-input-field-flip:focus + .hbe-input-field-flip,
+.input--filled .hbe-input-field-flip {
+	background-color: transparent;
+	border-color: #666666;
+}
+/* flip theme }}} */
+
+/* xray theme {{{ */
+.hbe-input-xray {
+	overflow: hidden;
+	padding-bottom: 2.5em;
+}
+
+.hbe-input-field-xray {
+	padding: 0;
+	margin-top: 1.2em;
+	width: 100%;
+	background: transparent;
+	color: #84AF9B ;
+	font-size: 1.55em;
+}
+
+.hbe-input-label-xray {
+	position: absolute;
+	top: 2em;
+	left: 0;
+	display: block;
+	width: 100%;
+	text-align: left;
+	padding: 0em;
+	letter-spacing: 1px;
+	color: #84AF9B ;
+	pointer-events: none;
+	-webkit-transform-origin: 0 0;
+	transform-origin: 0 0;
+	-webkit-transition: -webkit-transform 0.2s 0.1s, color 0.3s;
+	transition: transform 0.2s 0.1s, color 0.3s;
+	-webkit-transition-timing-function: ease-out;
+	transition-timing-function: ease-out;
+}
+
+.hbe-graphic-xray {
+	stroke: #84AF9B ;
+	pointer-events: none;
+	stroke-width: 2px;
+	top: 1.25em;
+	bottom: 0px;
+	height: 3.275em;
+	-webkit-transition: -webkit-transform 0.7s, stroke 0.7s;
+	transition: transform 0.7s, stroke 0.7s;
+	-webkit-transition-timing-function: cubic-bezier(0, 0.25, 0.5, 1);
+	transition-timing-function: cubic-bezier(0, 0.25, 0.5, 1);
+}
+
+.hbe-input-field-xray:focus + .hbe-input-label-xray,
+.input--filled .hbe-input-label-xray {
+	color: #84AF9B ;
+	-webkit-transform: translate3d(0, 3.5em, 0) scale3d(0.85, 0.85, 1);
+	transform: translate3d(0, 3.5em, 0) scale3d(0.85, 0.85, 1);
+}
+
+.hbe-input-field-xray:focus ~ .hbe-graphic-xray,
+.input--filled .graphic-xray {
+	stroke: #84AF9B ;
+	-webkit-transform: translate3d(-66.6%, 0, 0);
+	transform: translate3d(-66.6%, 0, 0);
+}
+/* xray theme }}} */
+
+/* blink theme {{{ */
+.hbe-input-blink {
+	padding-top: 1em;
+}
+
+.hbe-input-field-blink {
+	width: 100%;
+	padding: 0.8em 0.5em;
+	background: transparent;
+	border: 2px solid;
+	color: #8781bd;
+	-webkit-transition: border-color 0.25s;
+	transition: border-color 0.25s;
+}
+
+.hbe-input-label-blink {
+	width: 100%;
+	position: absolute;
+	top: 0;
+	text-align: left;
+	overflow: hidden;
+	padding: 0;
+	pointer-events: none;
+	-webkit-transform: translate3d(0, 3em, 0);
+	transform: translate3d(0, 3em, 0);
+}
+
+.hbe-input-label-content-blink {
+	padding: 0 1em;
+	font-weight: 400;
+	color: #b5b5b5;
+}
+
+.hbe-input-label-content-blink::after {
+	content: attr(data-content);
+	position: absolute;
+	top: -200%;
+	left: 0;
+	color: #8781bd ;
+	font-weight: 800;
+}
+
+.hbe-input-field-blink:focus,
+.input--filled .hbe-input-field-blink {
+	border-color: #8781bd ;
+}
+
+.hbe-input-field-blink:focus + .hbe-input-label-blink,
+.input--filled .hbe-input-label-blink {
+	-webkit-animation: anim-blink-1 0.25s forwards;
+	animation: anim-blink-1 0.25s forwards;
+}
+
+.hbe-input-field-blink:focus + .hbe-input-label-blink .hbe-input-label-content-blink,
+.input--filled .hbe-input-label-content-blink {
+	-webkit-animation: anim-blink-2 0.25s forwards ease-in;
+	animation: anim-blink-2 0.25s forwards ease-in;
+}
+
+@-webkit-keyframes anim-blink-1 {
+	0%, 70% {
+		-webkit-transform: translate3d(0, 3em, 0);
+		transform: translate3d(0, 3em, 0);
+	}
+	71%, 100% {
+		-webkit-transform: translate3d(0, 0, 0);
+		transform: translate3d(0, 0, 0);
+	}
+}
+
+@-webkit-keyframes anim-blink-2 {
+	0% {
+		-webkit-transform: translate3d(0, 0, 0);
+		transform: translate3d(0, 0, 0);
+	}
+	70%, 71% {
+		-webkit-transform: translate3d(0, 125%, 0);
+		transform: translate3d(0, 125%, 0);
+		opacity: 0;
+		-webkit-animation-timing-function: ease-out;
+	}
+	100% {
+		color: transparent;
+		-webkit-transform: translate3d(0, 200%, 0);
+		transform: translate3d(0, 200%, 0);
+	}
+}
+
+@keyframes anim-blink-1 {
+	0%, 70% {
+		-webkit-transform: translate3d(0, 3em, 0);
+		transform: translate3d(0, 3em, 0);
+	}
+	71%, 100% {
+		-webkit-transform: translate3d(0, 0, 0);
+		transform: translate3d(0, 0, 0);
+	}
+}
+
+@keyframes anim-blink-2 {
+	0% {
+		-webkit-transform: translate3d(0, 0, 0);
+		transform: translate3d(0, 0, 0);
+	}
+	70%, 71% {
+		-webkit-transform: translate3d(0, 125%, 0);
+		transform: translate3d(0, 125%, 0);
+		opacity: 0;
+		-webkit-animation-timing-function: ease-out;
+	}
+	100% {
+		color: transparent;
+		-webkit-transform: translate3d(0, 200%, 0);
+		transform: translate3d(0, 200%, 0);
+	}
+}
+/* blink theme }}} */
+
+/* surge theme {{{ */
+.hbe-input-surge {
+	overflow: hidden;
+	padding-bottom: 1em;
+}
+
+.hbe-input-field-surge {
+	padding: 0.25em 0.5em;
+	margin-top: 1.25em;
+	width: 100%;
+	background: transparent;
+	color: #D0D0D0;
+	font-size: 1.55em;
+	opacity: 0;
+}
+
+.hbe-input-label-surge {
+	width: 100%;
+	text-align: left;
+	position: absolute;
+	top: 1em;
+	pointer-events: none;
+	overflow: hidden;
+	padding: 0 0.25em;
+	-webkit-transform: translate3d(1em, 2.75em, 0);
+	transform: translate3d(1em, 2.75em, 0);
+	-webkit-transition: -webkit-transform 0.3s;
+	transition: transform 0.3s;
+}
+
+.hbe-input-label-content-surge {
+	color: #A4A5A6;
+	padding: 0.4em 0 0.25em;
+	-webkit-transition: -webkit-transform 0.3s;
+	transition: transform 0.3s;
+}
+
+.hbe-input-label-content-surge::after {
+	content: attr(data-content);
+	position: absolute;
+	font-weight: 800;
+	top: 100%;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	color: #2C3E50;
+	padding: 0.25em 0;
+	letter-spacing: 1px;
+	font-size: 0.85em;
+}
+
+.hbe-graphic-surge {
+	fill: #2C3E50;
+	pointer-events: none;
+	top: 1em;
+	bottom: 0px;
+	height: 4.5em;
+	z-index: -1;
+	-webkit-transition: -webkit-transform 0.7s, fill 0.7s;
+	transition: transform 0.7s, fill 0.7s;
+	-webkit-transition-timing-function: cubic-bezier(0, 0.25, 0.5, 1);
+	transition-timing-function: cubic-bezier(0, 0.25, 0.5, 1);
+}
+
+.hbe-input-field-surge:focus,
+.input--filled .hbe-input-field-surge {
+	-webkit-transition: opacity 0s 0.35s;
+	transition: opacity 0s 0.35s;
+	opacity: 1;
+}
+
+.hbe-input-field-surge:focus + .hbe-input-label-surge,
+.input--filled .hbe-input-label-surge {
+	-webkit-transition-delay: 0.15s;
+	transition-delay: 0.15s;
+	-webkit-transform: translate3d(0, 0, 0);
+	transform: translate3d(0, 0, 0);
+}
+
+.hbe-input-field-surge:focus + .hbe-input-label-surge .hbe-input-label-content-surge,
+.input--filled .hbe-input-label-content-surge {
+	-webkit-transition-delay: 0.15s;
+	transition-delay: 0.15s;
+	-webkit-transform: translate3d(0, -100%, 0);
+	transform: translate3d(0, -100%, 0);
+}
+
+.hbe-input-field-surge:focus ~ .hbe-graphic-surge,
+.input--filled .graphic-surge {
+	fill: #2C3E50;
+	-webkit-transform: translate3d(-66.6%, 0, 0);
+	transform: translate3d(-66.6%, 0, 0);
+}
+/* surge theme }}} */
+
+/* shrink theme {{{ */
+.hbe-input-field-shrink {
+	width: 100%;
+	background: transparent;
+	padding: 0.5em 0;
+	margin-bottom: 2em;
+	color: #2C3E50;
+}
+
+.hbe-input-label-shrink {
+	width: 100%;
+	position: absolute;
+	text-align: left;
+	font-size: 1em;
+	padding: 10px 0 5px;
+	pointer-events: none;
+}
+
+.hbe-input-label-shrink::after {
+	content: '';
+	position: absolute;
+	width: 100%;
+	height: 7px;
+	background: #B7C3AC;
+	left: 0;
+	top: 100%;
+	-webkit-transform-origin: 50% 100%;
+	transform-origin: 50% 100%;
+	-webkit-transition: -webkit-transform 0.3s, background-color 0.3s;
+	transition: transform 0.3s, background-color 0.3s;
+}
+
+.hbe-input-label-content-shrink {
+	padding: 0;
+	-webkit-transform-origin: 0 0;
+	transform-origin: 0 0;
+	-webkit-transition: -webkit-transform 0.3s, color 0.3s;
+	transition: transform 0.3s, color 0.3s;
+}
+
+.hbe-input-field-shrink:focus + .hbe-input-label-shrink::after,
+.input--filled .hbe-input-label-shrink::after {
+	background: #84AF9B;
+	-webkit-transform: scale3d(1, 0.25, 1);
+	transform: scale3d(1, 0.25, 1);
+}
+
+.hbe-input-field-shrink:focus + .hbe-input-label-shrink .hbe-input-label-content-shrink,
+.input--filled .hbe-input-label-shrink .hbe-input-label-content-shrink {
+	color: #84AF9B;
+	-webkit-transform: translate3d(0, 2em, 0) scale3d(0.655, 0.655, 1);
+	transform: translate3d(0, 2em, 0) scale3d(0.655, 0.655, 1);
+}
+/* shrink theme }}} */
+</style><script data-pjax src="/lib/hbe-ex.js"></script><link href="/css/hbe-ex.style.css" rel="stylesheet" type="text/css"></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://artcg.design">Rhymo</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://artcg.design/posts/d7a43cd1.html">https://artcg.design/posts/d7a43cd1.html</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://artcg.design" target="_blank">艺设</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80/">王者荣耀</a></div><div class="post-share"><div class="social-share" data-image="https://pic2.imgdb.cn/i/035M1mQrmZZ8mcMPO2tg6Z.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related  no-desc" href="/posts/444235e.html" title="凡人修仙传白凝夫人同人图高清插画美图御姐图包合集"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://pic1.imgdb.cn/i/035LptR3NEnP2MEpTIwYe2.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">凡人修仙传白凝夫人同人图高清插画美图御姐图包合集</div></div></div></a><a class="pagination-related  no-desc" href="/posts/bffbca24.html" title="凡人修仙传凤冰壁纸原画同人插画cos美图"><img class="cover" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://pic1.imgdb.cn/i/035Lvl8n3h7XivkkZE3Pki.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">凡人修仙传凤冰壁纸原画同人插画cos美图</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related no-desc" href="/posts/acfa7141.html" title="王者荣耀王昭君梦江南无双皮肤彩墨国风同人图 896896-20"><img class="cover" no-lazyload src="https://pic1.imgdb.cn/i/035LptQ3fLLTvqVJoo6il4.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-27</div><div class="info-item-2">王者荣耀王昭君梦江南无双皮肤彩墨国风同人图 896896-20</div></div></div></a></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">Rhymo</div><div class="author-info-description">始于热爱，成于创造</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">13</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">11</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">2</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://space.bilibili.com/73403039"><i class="fab fa-bilibili"></i><span>Bilibili</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://space.bilibili.com/73403039" target="_blank" title="Bilibili"><i class="fab fa-bilibili" style="--social-color-light:#24292e;--social-color-dark:#f0f6fc;"></i></a><a class="social-icon" href="https://www.pixiv.net/users/33995853" target="_blank" title="Pixiv"><i class="fa-brands fa-pixiv" style="--social-color-light:#24292e;--social-color-dark:#f0f6fc;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">微信公众号：artcgdesign<br>QQ群:813145834<br>QQ频道:pd85996286<br></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content toc-div-class" style="display:none"></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2020 - 2026 By Rhymo</span></div><div class="footer_custom_text">ArtCG.DESIGN</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=1.1.4"></script><script src="/js/main.js?v=1.1.4"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><div class="js-pjax"></div><script defer="defer" src="/js/rightmenu.js?v=1.1.4"></script><script defer="defer" id="bg3d" data-mobile="false" data-zindex="-1" data-opacity="1" src="/js/bg3d.js?v=1.1.4"></script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : window.location.href = e.request.responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=1.1.4"></script></div></div></body></html>
